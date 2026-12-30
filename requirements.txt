@@ -1,0 +1,6 @@
+python-docx
+python-dotenv
+numpy
+pandas
+openai
+alpaca-py
